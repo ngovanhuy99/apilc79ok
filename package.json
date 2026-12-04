@@ -1,0 +1,16 @@
+{
+  "name": "lc79-api",
+  "version": "1.0.0",
+  "description": "Smart Random Predictor",
+  "main": "sever.js",
+  "scripts": {
+    "start": "node sever.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
